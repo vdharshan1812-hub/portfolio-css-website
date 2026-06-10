@@ -1,0 +1,407 @@
+:root{
+    --bg:#1a75d7d6;
+    --card:#69aefc;
+    --text:#ffffff;
+    --white:#ffffff;
+}
+
+.dark{
+    --bg:#121212;
+    --card:#1e1e1e;
+    --text:#ffffff;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background: linear-gradient(135deg,#0b75e6,#0c6ad582);
+    color: white;
+    overflow-x: hidden;
+    position: relative;
+    transition: all 0.4s ease;
+}
+
+/* Dark Mode */
+body.dark-mode{
+    background: linear-gradient(135deg,#0f172a,#1e293b);
+    color: white;
+}
+
+/* About Card */
+body.dark-mode .about{
+    background:#1e293b;
+    color:white;
+}
+
+/* Contact Card */
+body.dark-mode .contact-info{
+    background:#1e293b;
+    color:white;
+}
+
+/* Skills */
+body.dark-mode .skill-box span{
+    background:#334155;
+    color:white;
+}
+
+/* Projects */
+body.dark-mode .project{
+    background:#1e293b;
+    color:white;
+}
+
+/* Navbar Buttons */
+body.dark-mode nav a{
+    background:#334155;
+    color:white;
+}
+
+/* GitHub & LinkedIn Buttons */
+body.dark-mode .buttons{
+    background:#334155;
+    color:white;
+}
+
+header{
+    position:sticky;
+    top:0;
+    z-index:100;
+    background:rgba(0,0,0,0.15);
+    backdrop-filter:blur(15px);
+    padding:20px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+nav{
+    display:flex;
+    gap:20px;
+}
+
+nav a{
+    color:black;
+    text-decoration:none;
+    padding:12px 22px;
+    border:2px solid rgba(255,255,255,0.4);
+    border-radius:30px;
+    transition:all 0.3s ease;
+    background:white;
+    backdrop-filter:blur(10px);
+}
+
+nav a:hover{
+    background:white;
+    color:#5b84b1;
+    transform:translateY(-3px);
+}
+
+#themeBtn{
+    padding:10px 15px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:30px;
+}
+
+.profile{
+    width:220px;
+    height:220px;
+    border-radius:50%;
+    object-fit:cover;
+    border:5px solid white;
+}
+
+.hero h1{
+    font-size:4rem;
+    margin-top:15px;
+}
+
+.hero h3{
+    color:#d8ecff;
+}
+
+.buttons{
+    display:flex;
+    gap:15px;
+    flex-wrap:wrap;
+    margin-top:25px;
+}
+
+.btn,
+.btn-outline{
+    padding:12px 25px;
+    border-radius:10px;
+    text-decoration:none;
+    transition:.3s;
+}
+
+.btn{
+    background:white;
+    color:#333;
+}
+
+.btn-outline{
+    border:2px solid white;
+    color:black;
+    background: white;
+}
+
+.btn:hover,
+.btn-outline:hover{
+    transform:translateY(-5px);
+}
+
+section{
+    padding:80px 10%;
+}
+
+section h2{
+    text-align:center;
+    margin-bottom:30px;
+}
+.about{
+    max-width:900px;
+    margin:30px auto;
+    padding:35px;
+    border-radius:25px;
+
+    background:white;
+    backdrop-filter:blur(12px);
+
+    border:1px solid #0b85a3;
+
+    color:black;
+    line-height:1.9;
+    font-size:18px;
+
+    box-shadow:0 8px 25px rgba(0,0,0,0.15);
+
+    transition:all .3s ease;
+}
+
+.about:hover{
+    transform:translateY(-8px);
+    box-shadow:0 15px 35px rgba(0,0,0,0.25);
+}
+
+.skill-box{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:15px;
+}
+
+.skill-box span{
+    background:white;
+    color:#333;
+    padding:12px 25px;
+    border-radius:30px;
+    font-weight:600;
+    cursor:pointer;
+    transition:all 0.3s ease;
+}
+
+.skill-box span:hover{
+    transform:translateY(-12px);
+    box-shadow:0 10px 20px rgba(0,0,0,0.2);
+}
+.projects-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:20px;
+}
+
+.project{
+    background:white;
+    color:black;
+    backdrop-filter:blur(10px);
+    padding:25px;
+    border-radius:20px;
+    transition:all 0.3s ease;
+}
+
+.project:hover{
+    transform:translateY(-12px);
+    box-shadow:0 10px 25px rgba(0,0,0,0.25);
+}
+
+.contact-info{
+    max-width:700px;
+    margin:auto;
+    color: black;
+    background-color:white;
+    backdrop-filter:blur(10px);
+    padding:30px;
+    border-radius:20px;
+    border:1px solid rgba(255,255,255,.2);
+    transition:all 0.3s ease;
+}
+
+.contact-info:hover{
+    transform:translateY(-8px);
+}
+.contact-info p{
+    margin:15px 0;
+}
+
+.contact-info a{
+    color:white;
+    text-decoration:none;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+}
+
+@media(max-width:768px){
+
+    header{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    nav{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    .hero h1{
+        font-size:2.5rem;
+    }
+
+    .profile{
+        width:170px;
+        height:170px;
+    }
+
+    section{
+        padding:60px 5%;
+    }
+}
+section{
+    animation:fadeUp 1s ease;
+}
+
+@keyframes fadeUp{
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+.background-animation{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    z-index: -1;
+}
+
+.background-animation span{
+    position: absolute;
+    display: block;
+    width: 15px;
+    height: 15px;
+    background: rgba(255,255,255,0.3);
+    border-radius: 50%;
+    animation: float 20s linear infinite;
+}
+
+.background-animation span:nth-child(1){
+    left:10%;
+    animation-duration:15s;
+}
+
+.background-animation span:nth-child(2){
+    left:20%;
+    width:25px;
+    height:25px;
+    animation-duration:22s;
+}
+
+.background-animation span:nth-child(3){
+    left:35%;
+    animation-duration:18s;
+}
+
+.background-animation span:nth-child(4){
+    left:50%;
+    width:20px;
+    height:20px;
+    animation-duration:25s;
+}
+
+.background-animation span:nth-child(5){
+    left:65%;
+    animation-duration:17s;
+}
+
+.background-animation span:nth-child(6){
+    left:75%;
+    width:30px;
+    height:30px;
+    animation-duration:28s;
+}
+
+.background-animation span:nth-child(7){
+    left:85%;
+    animation-duration:19s;
+}
+
+.background-animation span:nth-child(8){
+    left:95%;
+    animation-duration:23s;
+}
+
+.background-animation span:nth-child(9){
+    left:45%;
+    animation-duration:20s;
+}
+
+.background-animation span:nth-child(10){
+    left:5%;
+    animation-duration:26s;
+}
+
+@keyframes float{
+    0%{
+        transform: translateY(100vh) scale(0);
+        opacity:0;
+    }
+
+    50%{
+        opacity:1;
+    }
+
+    100%{
+        transform: translateY(-100px) scale(1.5);
+        opacity:0;
+    }
+}
